@@ -1,17 +1,17 @@
 {
-  "lastCheckedAt": "2026-11-25T09:40:07.759Z",
+  "lastCheckedAt": "2026-12-02T22:30:06.417Z",
   "latestMilestone": 159,
   "latestByPlatform": {
     "Windows": {
-      "version": "159.0.8154.34",
+      "version": "159.0.8154.59",
       "milestone": 159
     },
     "Mac": {
-      "version": "159.0.8154.34",
+      "version": "159.0.8154.59",
       "milestone": 159
     },
     "Linux": {
-      "version": "158.0.8127.88",
+      "version": "158.0.8127.107",
       "milestone": 158
     }
   }
